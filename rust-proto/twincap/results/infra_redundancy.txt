@@ -1,0 +1,6 @@
+graph=as-transit,n=86298,m=176816,n_red=42430,m_red=116916,nred=0.4917,mred=0.6612,t=0.0570,type_AS=86298,merged_AS=0.5927
+graph=inventory-DE,n=19705,m=22866,n_red=5067,m_red=8215,nred=0.2571,mred=0.3593,t=0.0084,type_AS=3197,merged_AS=0.2340,type_NET=14256,merged_NET=0.9862,type_ORG=2252,merged_ORG=0.7993
+graph=inventory-NL,n=12286,m=13720,n_red=2309,m_red=3721,nred=0.1879,mred=0.2712,t=0.0058,type_AS=1801,merged_AS=0.3748,type_NET=9579,merged_NET=0.9899,type_ORG=906,merged_ORG=0.7605
+graph=inventory-BR,n=32068,m=43177,n_red=14919,m_red=26027,nred=0.4652,mred=0.6028,t=0.0186,type_AS=9034,merged_AS=0.2029,type_NET=14515,merged_NET=0.9849,type_ORG=8519,merged_ORG=0.9074
+graph=threat-intel,n=261307,m=744935,n_red=49423,m_red=163420,nred=0.1891,mred=0.2194,t=0.0818,type_AS=13101,merged_AS=0.0489,type_FEED=77,merged_FEED=0.0000,type_IP=248129,merged_IP=0.9043
+graph=ubuntu-deps,n=71652,m=306371,n_red=58404,m_red=282445,nred=0.8151,mred=0.9219,t=0.0560,type_PKG=71652,merged_PKG=0.2225
